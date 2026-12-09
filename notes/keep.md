@@ -40,7 +40,7 @@ Copy-Item ..\bakerydemodb.before bakerydemodb -Force
 - [ ] [추가] 블로그 목록 카드 → 날짜와 글쓴이가 보인다 — 첫 카드 "March 21, 2019 by Lightnin' Hopkins" (원본 GET 확인). Bread and Circuses = Olivia Ava. Sliced Bread = Roberta Johnson, Lightnin' Hopkins
 - [ ] [추가] 블로그 목록 위쪽 → 태그 단추가 알파벳 순으로 보인다 — 글에 달린 태그만 나온다: baking · dessert · fermentation · fire · grain · sandwich · soda · yeast (태그 13개 가운데 bike · economics · europe · pie · pineapple은 글이 없어 나오지 않는다)
 - [ ] [요청] 태그 yeast를 누른다 → 그 태그의 글 3개만 남고 "Viewing all blog posts by yeast"가 보인다 — `/blog/tags/yeast/` · Tracking Wild Yeast · Bread and Circuses · The Joy of (Baking) Soda. **원본 특이 동작**: 태그 화면은 날짜순이 아니라 트리 순서다(`blog/models.py:207`의 `get_posts`에 `order_by`가 없다)
-- [ ] [추가] 글이 없는 태그 주소를 연다 → 블로그 목록으로 돌아가고 안내 문구가 보인다 — `/blog/tags/pie/` → `/blog/` · "There are no blog posts tagged with "pie"" (`blog/models.py:186-189`)
+- [ ] [추가] 없는 태그 주소를 연다 → 블로그 목록으로 돌아가고 안내 문구가 보인다 — `/blog/tags/no-such-tag/` → `/blog/` · "There are no blog posts tagged with "no-such-tag"" (`blog/models.py:186-189`). **원본 특이 동작**: DB에 있지만 글이 없는 태그(`/blog/tags/pie/`)는 돌아가지 않고 빈 태그 화면(200)이 뜬다 (2026-12-09 기대값 수집 때 바로잡음 — 처음 초안은 pie가 돌아간다고 잘못 적었다)
 - [ ] [추가] 블로그 글을 연다 → 소개 · 글쓴이(사진과 이름) · 발행일 · 본문 · 「Tagged with」 태그 단추가 보이고, 태그를 누르면 태그 화면으로 간다 — 예: `/blog/wild-yeast/` 태그 yeast · fermentation
 
 ## 빵 `/breads/`
@@ -115,6 +115,9 @@ Copy-Item ..\bakerydemodb.before bakerydemodb -Force
 | 영업 상태를 이 PC의 현지 시각으로 판단한다 (테스트는 시각 고정) | `locations/models.py:185-186` |
 | API가 본문 · 날짜를 내보내지 않는다 (`fields=` → 400) | 모델에 `api_fields` 없음 (원본 GET 확인) |
 | API 주소가 Site 레코드의 `127.0.0.1:8000`으로 나온다 | `wagtailcore_site` (hostname 127.0.0.1, port 8000) |
+| 글이 없는 태그(pie)는 목록으로 돌아가지 않고 빈 태그 화면이 뜬다 (없는 태그만 돌아간다) | `blog/models.py:184-189` (기대값 수집에서 발견) |
+| 태그 단추 주소 끝에 `/`가 없어 먼저 301로 `/`가 붙은 주소로 간다 | `blog/models.py:118-122` (기대값 수집에서 발견) |
+| 검색이 어간을 다루지 않는다: `circus`는 "Bread and Circuses"를 찾지 못한다 | SQLite 검색 백엔드 (기대값 수집에서 발견) |
 
 ## 화면 확인 때 사람이 정할 것
 

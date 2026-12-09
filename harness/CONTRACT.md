@@ -23,16 +23,16 @@
 
 | keep.md 영역 | 줄 수 | 테스트 이름 (단계 2) | 원본 특이 동작 |
 |---|---|---|---|
-| 메뉴 · 공통 | 6 | | |
-| 홈 | 3 | | |
-| 블로그 | 6 | | 태그 화면 트리 순서 |
-| 빵 | 3 | | |
-| 매장 | 4 | | 현지 시각 기준 영업 상태 (테스트는 시각 고정) |
-| 검색 | 5 | | 빵 앞 "Bread" 콜론 없음 |
-| 문의 | 4 | | |
-| 갤러리 · About | 2 | | 갤러리 순서 미정 (집합 비교) |
-| API | 7 | | `api_fields` 없음 · `fields=` → 400 · 주소가 Site의 8000 포트 |
-| 데이터 | 1 | | |
+| 메뉴 · 공통 | 6 | `tests/test_common.py`: `test_menu_top_items` · `test_menu_mobile_toggle` · `test_logo_home` · `test_breadcrumbs` · `test_footer` · `test_not_found` | |
+| 홈 | 3 | `tests/test_home.py`: `test_home_hero` · `test_home_promo` · `test_home_featured_sections` | |
+| 블로그 | 6 | `tests/test_blog.py`: `test_blog_index_order` · `test_blog_index_card_meta` · `test_blog_tag_buttons` · `test_blog_tag_pages` · `test_blog_unknown_tag` · `test_blog_post_pages` | 태그 화면 트리 순서 · 글 없는 태그는 빈 화면(없는 태그만 돌아감) · 태그 단추 주소 301 |
+| 빵 | 3 | `tests/test_breads.py`: `test_breads_index` · `test_breads_pages` · `test_breads_pagination` | |
+| 매장 | 4 | `tests/test_locations.py`: `test_locations_index` · `test_locations_hours` · `test_locations_open_status` · `test_locations_pages` | 현지 시각 기준 영업 상태 (테스트는 시각 고정) |
+| 검색 | 5 | `tests/test_search.py`: `test_search_results` · `test_search_no_results` · `test_search_empty` · `test_search_header_form` · `test_search_records_query` | 빵 앞 "Bread" 콜론 없음 · 어간 없음(`circus` 결과 없음) |
+| 문의 | 4 | `tests/test_contact.py`: `test_contact_form_fields` · `test_contact_submit_thanks` · `test_contact_submission_saved` · `test_contact_required_missing` | |
+| 갤러리 · About | 2 | `tests/test_gallery_about.py`: `test_gallery_images` · `test_about_page` | 갤러리 순서 미정 (집합 비교) |
+| API | 7 | `tests/test_api.py`: `test_api_pages_list` · `test_api_pages_type_filter` · `test_api_unknown_field` · `test_api_page_detail` · `test_api_url_hosts` · `test_api_images_list` · `test_api_documents_list` | `api_fields` 없음 · `fields=` → 400 · 주소가 Site의 8000 포트 |
+| 데이터 | 1 | `tests/test_data.py`: `test_data_counts` | |
 
 테스트 작성 규칙:
 - 확인은 유저가 보는 글 · 순서 · 링크 · 상태 코드 · JSON 값으로 한다. HTML 세부(속성 순서, 클래스, 이미지 렌디션 파일 이름)에 기대지 않는다 — 판이 바뀌어도 기능이 같으면 통과해야 한다.

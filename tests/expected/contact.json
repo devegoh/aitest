@@ -1,0 +1,59 @@
+{
+  "contact_form_fields": {
+    "fields": [
+      {
+        "label": "Subject",
+        "options": null,
+        "required_mark": true,
+        "widget": "input:text"
+      },
+      {
+        "label": "Your Name",
+        "options": null,
+        "required_mark": true,
+        "widget": "input:text"
+      },
+      {
+        "label": "Your Email",
+        "options": null,
+        "required_mark": true,
+        "widget": "input:email"
+      },
+      {
+        "label": "Purpose",
+        "options": [
+          "Comment",
+          "Question",
+          "Feedback"
+        ],
+        "required_mark": true,
+        "widget": "select"
+      },
+      {
+        "label": "Body",
+        "options": null,
+        "required_mark": true,
+        "widget": "textarea"
+      }
+    ],
+    "method": "POST",
+    "submit": [
+      "submit"
+    ]
+  },
+  "contact_required_missing": {
+    "fields_shown": 5,
+    "form_shown_again": true,
+    "saved": 0,
+    "status": 200,
+    "thanks_shown": false
+  },
+  "contact_submission_saved": {
+    "after": 2,
+    "before": 1
+  },
+  "contact_submit_thanks": {
+    "main_text": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+    "status": 200
+  }
+}

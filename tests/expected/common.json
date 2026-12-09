@@ -1,0 +1,148 @@
+{
+  "breadcrumbs": {
+    "/": [],
+    "/about/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": null,
+        "text": "About"
+      }
+    ],
+    "/blog/wild-yeast/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": null,
+        "text": "Tracking Wild Yeast"
+      }
+    ],
+    "/breads/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": null,
+        "text": "Breads"
+      }
+    ],
+    "/breads/anpan/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/breads/",
+        "text": "Breads"
+      },
+      {
+        "href": null,
+        "text": "Anpan"
+      }
+    ],
+    "/contact-us/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": null,
+        "text": "Contact Us"
+      }
+    ],
+    "/locations/reykjavik/": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/locations/",
+        "text": "Locations"
+      },
+      {
+        "href": null,
+        "text": "Reykjavik"
+      }
+    ]
+  },
+  "footer": {
+    "icons": [
+      "fa-circle",
+      "fa-github",
+      "fa-circle",
+      "fa-twitter",
+      "fa-circle",
+      "fa-link"
+    ],
+    "icons_defined_in_page_css": {
+      "fa-circle": true,
+      "fa-github": true,
+      "fa-link": true,
+      "fa-twitter": true
+    },
+    "links": [
+      "https://github.com/wagtail/wagtail",
+      "https://twitter.com/wagtailcms",
+      "https://wagtail.org/"
+    ],
+    "text": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  },
+  "logo_home": {
+    "h1": "Welcome to the Wagtail Bakery!",
+    "href": "/",
+    "status": 200,
+    "text": "The Wagtail Bakery"
+  },
+  "menu_mobile_toggle": {
+    "button": true,
+    "button_text": "Toggle navigation",
+    "nav": true,
+    "nav_folded_on_load": true
+  },
+  "menu_top_items": [
+    {
+      "href": "/breads/",
+      "status": 200,
+      "title": "Breads"
+    },
+    {
+      "href": "/locations/",
+      "status": 200,
+      "title": "Locations"
+    },
+    {
+      "href": "/blog/",
+      "status": 200,
+      "title": "Blog"
+    },
+    {
+      "href": "/gallery/",
+      "status": 200,
+      "title": "Gallery"
+    },
+    {
+      "href": "/contact-us/",
+      "status": 200,
+      "title": "Contact Us"
+    },
+    {
+      "href": "/about/",
+      "status": 200,
+      "title": "About"
+    }
+  ],
+  "not_found": {
+    "h1": "Page not found",
+    "h2": "Sorry, this page could not be found.",
+    "status": 404
+  }
+}

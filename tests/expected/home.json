@@ -1,0 +1,89 @@
+{
+  "home_featured_sections": [
+    {
+      "items": [
+        {
+          "href": "/breads/anadama-bread/",
+          "status": 200,
+          "title": "Anadama"
+        },
+        {
+          "href": "/breads/anpan/",
+          "status": 200,
+          "title": "Anpan"
+        },
+        {
+          "href": "/breads/appam-hoppers/",
+          "status": 200,
+          "title": "Appam"
+        },
+        {
+          "href": "/breads/arepa/",
+          "status": 200,
+          "title": "Arepa"
+        }
+      ],
+      "title": "Breads"
+    },
+    {
+      "items": [
+        {
+          "href": "/locations/new-york/",
+          "status": 200,
+          "title": "Hof"
+        },
+        {
+          "href": "/locations/reykjavik/",
+          "status": 200,
+          "title": "Reykjavik"
+        },
+        {
+          "href": "/locations/london/",
+          "status": 200,
+          "title": "Vik"
+        }
+      ],
+      "title": "Locations"
+    },
+    {
+      "items": [
+        {
+          "href": null,
+          "title": "Tracking Wild Yeast"
+        },
+        {
+          "href": null,
+          "title": "Bread and Circuses"
+        },
+        {
+          "href": null,
+          "title": "The Great Icelandic Baking Show"
+        },
+        {
+          "href": null,
+          "title": "The Joy of (Baking) Soda"
+        },
+        {
+          "href": null,
+          "title": "The Greatest Thing Since Sliced Bread"
+        },
+        {
+          "href": null,
+          "title": "Desserts with Benefits"
+        }
+      ],
+      "title": "Blog"
+    }
+  ],
+  "home_hero": {
+    "cta_href": "/about/",
+    "cta_status": 200,
+    "cta_text": "Learn more about Wagtail",
+    "h1": "Welcome to the Wagtail Bakery!",
+    "lead": "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System."
+  },
+  "home_promo": {
+    "text": "Our most excellent bread There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+    "title": "Our most excellent bread"
+  }
+}

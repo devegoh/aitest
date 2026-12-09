@@ -1,0 +1,63 @@
+{
+  "data_counts": {
+    "counts": {
+      "blog_pages": 6,
+      "bread_pages": 11,
+      "bread_types": 18,
+      "collections": 4,
+      "countries": 25,
+      "footer_texts": 1,
+      "form_submissions": 1,
+      "images": 37,
+      "ingredients": 5,
+      "live_pages": 31,
+      "location_hours": 42,
+      "location_pages": 6,
+      "pages": 31,
+      "people": 4,
+      "search_daily_hits": 3,
+      "search_queries": 3,
+      "tags": 13
+    },
+    "fixture_models_skipped": [],
+    "page_titles": [
+      "About",
+      "Akranes",
+      "Anadama",
+      "Anpan",
+      "Appam",
+      "Arepa",
+      "Bagel",
+      "Baguette",
+      "Bammy",
+      "Bazin",
+      "Bhakri",
+      "Black bread",
+      "Blog",
+      "Bolani",
+      "Bread and Circuses",
+      "Breads",
+      "Contact Us",
+      "Desserts with Benefits",
+      "Gallery",
+      "Hof",
+      "Höfn",
+      "Locations",
+      "Reykjavik",
+      "Root",
+      "Selfoss",
+      "The Great Icelandic Baking Show",
+      "The Greatest Thing Since Sliced Bread",
+      "The Joy of (Baking) Soda",
+      "Tracking Wild Yeast",
+      "Vik",
+      "Welcome to the Wagtail Bakery!"
+    ],
+    "people": [
+      "Lightnin' Hopkins",
+      "Muddy Waters",
+      "Olivia Ava",
+      "Roberta Johnson"
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "search_empty": {
+    "main_text": "Search results You didn’t search for anything!",
+    "status": 200
+  },
+  "search_header_form": {
+    "action": "/search",
+    "field": "q",
+    "final_h1": "Search results",
+    "final_path": "/search/",
+    "final_query": "q=bread",
+    "first_status": 301,
+    "method": "get",
+    "redirect_to": "/search/?q=bread"
+  },
+  "search_no_results": {
+    "main_text": "Search results No results found",
+    "status": 200
+  },
+  "search_records_query": {
+    "after": {
+      "bread_hits": 1,
+      "queries": 4
+    },
+    "before": {
+      "bread_hits": 0,
+      "queries": 3
+    },
+    "existing": [
+      "chocolate",
+      "circus",
+      "london"
+    ]
+  },
+  "search_results": {
+    "bread": {
+      "page1": {
+        "items": [
+          {
+            "href": "/breads/bagel/",
+            "line": "Bread Bagel"
+          },
+          {
+            "href": "/breads/black-bread/",
+            "line": "Bread Black bread"
+          },
+          {
+            "href": "/blog/bread-circuses/",
+            "line": "Blog post: Bread and Circuses"
+          },
+          {
+            "href": "/blog/icelandic-baking/",
+            "line": "Blog post: The Great Icelandic Baking Show"
+          },
+          {
+            "href": "/blog/joy-baking-soda/",
+            "line": "Blog post: The Joy of (Baking) Soda"
+          },
+          {
+            "href": "/blog/sliced-bread/",
+            "line": "Blog post: The Greatest Thing Since Sliced Bread"
+          }
+        ],
+        "searched": "You searched for “bread”",
+        "status": 200
+      },
+      "page2": {
+        "items": [
+          {
+            "href": "/breads/bagel/",
+            "line": "Bread Bagel"
+          },
+          {
+            "href": "/breads/black-bread/",
+            "line": "Bread Black bread"
+          },
+          {
+            "href": "/blog/bread-circuses/",
+            "line": "Blog post: Bread and Circuses"
+          },
+          {
+            "href": "/blog/icelandic-baking/",
+            "line": "Blog post: The Great Icelandic Baking Show"
+          },
+          {
+            "href": "/blog/joy-baking-soda/",
+            "line": "Blog post: The Joy of (Baking) Soda"
+          },
+          {
+            "href": "/blog/sliced-bread/",
+            "line": "Blog post: The Greatest Thing Since Sliced Bread"
+          }
+        ],
+        "searched": "You searched for “bread”",
+        "status": 200
+      }
+    },
+    "circus": {
+      "page1": {
+        "items": [],
+        "searched": null,
+        "status": 200
+      },
+      "page2": {
+        "items": [],
+        "searched": null,
+        "status": 200
+      }
+    },
+    "iceland": {
+      "page1": {
+        "items": [
+          {
+            "href": "/locations/new-york/",
+            "line": "Location: Hof"
+          },
+          {
+            "href": "/locations/reykjavik/",
+            "line": "Location: Reykjavik"
+          },
+          {
+            "href": "/locations/london/",
+            "line": "Location: Vik"
+          },
+          {
+            "href": "/locations/wellington/",
+            "line": "Location: Selfoss"
+          },
+          {
+            "href": "/locations/hofn/",
+            "line": "Location: Höfn"
+          },
+          {
+            "href": "/locations/akranes/",
+            "line": "Location: Akranes"
+          },
+          {
+            "href": "/blog/icelandic-baking/",
+            "line": "Blog post: The Great Icelandic Baking Show"
+          }
+        ],
+        "searched": "You searched for “iceland”",
+        "status": 200
+      },
+      "page2": {
+        "items": [
+          {
+            "href": "/locations/new-york/",
+            "line": "Location: Hof"
+          },
+          {
+            "href": "/locations/reykjavik/",
+            "line": "Location: Reykjavik"
+          },
+          {
+            "href": "/locations/london/",
+            "line": "Location: Vik"
+          },
+          {
+            "href": "/locations/wellington/",
+            "line": "Location: Selfoss"
+          },
+          {
+            "href": "/locations/hofn/",
+            "line": "Location: Höfn"
+          },
+          {
+            "href": "/locations/akranes/",
+            "line": "Location: Akranes"
+          },
+          {
+            "href": "/blog/icelandic-baking/",
+            "line": "Blog post: The Great Icelandic Baking Show"
+          }
+        ],
+        "searched": "You searched for “iceland”",
+        "status": 200
+      }
+    },
+    "yeast": {
+      "page1": {
+        "items": [
+          {
+            "href": "/blog/wild-yeast/",
+            "line": "Blog post: Tracking Wild Yeast"
+          }
+        ],
+        "searched": "You searched for “yeast”",
+        "status": 200
+      },
+      "page2": {
+        "items": [
+          {
+            "href": "/blog/wild-yeast/",
+            "line": "Blog post: Tracking Wild Yeast"
+          }
+        ],
+        "searched": "You searched for “yeast”",
+        "status": 200
+      }
+    }
+  }
+}

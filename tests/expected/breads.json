@@ -1,0 +1,300 @@
+{
+  "breads_index": {
+    "cards": [
+      {
+        "meta": [
+          "Origin Afghanistan",
+          "Type Flatbread"
+        ],
+        "title": "Bolani"
+      },
+      {
+        "meta": [
+          "Origin Scandinavia",
+          "Type Rye bread"
+        ],
+        "title": "Black bread"
+      },
+      {
+        "meta": [
+          "Origin India Pakistan",
+          "Type Unleavened Flatbread"
+        ],
+        "title": "Bhakri"
+      },
+      {
+        "meta": [
+          "Origin Libya",
+          "Type Unleavened bread"
+        ],
+        "title": "Bazin"
+      },
+      {
+        "meta": [
+          "Origin Jamaica",
+          "Type Flatbread"
+        ],
+        "title": "Bammy"
+      },
+      {
+        "meta": [
+          "Origin France",
+          "Type Yeast bread"
+        ],
+        "title": "Baguette"
+      },
+      {
+        "meta": [
+          "Origin Polish/Ashkenazi Jewish",
+          "Type Yeast bread"
+        ],
+        "title": "Bagel"
+      },
+      {
+        "meta": [
+          "Origin South America (Northern)",
+          "Type Cornbread"
+        ],
+        "title": "Arepa"
+      },
+      {
+        "meta": [
+          "Origin India (Kerala) Sri Lanka",
+          "Type Varies widely"
+        ],
+        "title": "Appam"
+      },
+      {
+        "meta": [
+          "Origin Japan",
+          "Type Sweet bun"
+        ],
+        "title": "Anpan"
+      },
+      {
+        "meta": [
+          "Origin United States (New England)",
+          "Type Yeast bread"
+        ],
+        "title": "Anadama"
+      }
+    ],
+    "h1": "Breads",
+    "status": 200
+  },
+  "breads_pages": {
+    "/breads/anadama-bread/": {
+      "h1": "Anadama",
+      "main_text": "Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "United States (New England)"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Yeast bread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/anpan/": {
+      "h1": "Anpan",
+      "main_text": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Japan"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Sweet bun"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/appam-hoppers/": {
+      "h1": "Appam",
+      "main_text": "Appam Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner. Origin India (Kerala) Sri Lanka Type Varies widely",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "India (Kerala) Sri Lanka"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Varies widely"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/arepa/": {
+      "h1": "Arepa",
+      "main_text": "Arepa Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela. Origin South America (Northern) Type Cornbread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "South America (Northern)"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Cornbread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/bagel/": {
+      "h1": "Bagel",
+      "main_text": "Bagel Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century. Origin Polish/Ashkenazi Jewish Type Yeast bread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Polish/Ashkenazi Jewish"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Yeast bread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "h1": "Baguette",
+      "main_text": "Baguette A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long. Origin France Type Yeast bread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "France"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Yeast bread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/bammy/": {
+      "h1": "Bammy",
+      "main_text": "Bammy Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack. Origin Jamaica Type Flatbread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Jamaica"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Flatbread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/bazin/": {
+      "h1": "Bazin",
+      "main_text": "Bazin When consumed, bazin may be \"crumpled and eaten with the fingers.\" Origin Libya Type Unleavened bread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Libya"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Unleavened bread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/bhakri/": {
+      "h1": "Bhakri",
+      "main_text": "Bhakri Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat. Origin India Pakistan Type Unleavened Flatbread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "India Pakistan"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Unleavened Flatbread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/black-bread/": {
+      "h1": "Black bread",
+      "main_text": "Black bread Rye bread is a type of bread made with various proportions of flour from rye grain Origin Scandinavia Type Rye bread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Scandinavia"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Rye bread"
+          ]
+        }
+      ],
+      "status": 200
+    },
+    "/breads/bolani/": {
+      "h1": "Bolani",
+      "main_text": "Bolani Perakai is made for special occasions like birthday parties, engagement parties or holidays. Origin Afghanistan Type Flatbread",
+      "meta": [
+        {
+          "label": "Origin",
+          "values": [
+            "Afghanistan"
+          ]
+        },
+        {
+          "label": "Type",
+          "values": [
+            "Flatbread"
+          ]
+        }
+      ],
+      "status": 200
+    }
+  },
+  "breads_pagination": {
+    "present": true,
+    "text": "previous 1 (current) next"
+  }
+}
